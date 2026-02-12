@@ -1,0 +1,3 @@
+# Shared skill directories to sync for Codex
+dev-env-maintainer
+repo-reviewer

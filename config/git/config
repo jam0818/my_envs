@@ -1,0 +1,35 @@
+# Git-delta configuration
+# IBM Carbon Design Style
+
+[core]
+    pager = delta
+
+[interactive]
+    diffFilter = delta --color-only
+
+[delta]
+    navigate = true
+    light = false
+    side-by-side = true
+    line-numbers = true
+    syntax-theme = none
+    
+    # IBM Carbon colors
+    minus-style = "syntax #da1e28"
+    minus-emph-style = "syntax #fa4d56"
+    plus-style = "syntax #42be65"
+    plus-emph-style = "syntax #6fdc8c"
+    hunk-header-style = "file line-number syntax"
+    hunk-header-decoration-style = "#0f62fe"
+    file-style = "#0f62fe"
+    file-decoration-style = "#0f62fe"
+    line-numbers-minus-style = "#da1e28"
+    line-numbers-plus-style = "#42be65"
+    line-numbers-left-style = "#6f6f6f"
+    line-numbers-right-style = "#6f6f6f"
+
+[merge]
+    conflictstyle = diff3
+
+[diff]
+    colorMoved = default

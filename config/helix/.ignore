@@ -1,0 +1,29 @@
+# Helix ignore patterns
+# このファイルをプロジェクトルートに置くとファイルピッカーで無視される
+
+# Node
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Rust
+target/
+Cargo.lock
+
+# Git
+.git/
+
+# Caches
+.cache/
+*.tmp
+*.log
+
+# IDE
+.vscode/
+.idea/

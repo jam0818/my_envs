@@ -1,0 +1,65 @@
+# ~/.config/starship.toml
+
+# IBM Carbon Design inspired theme
+# Rational, Functional, Minimal
+
+add_newline = true
+
+format = """
+$directory\
+$git_branch\
+$git_status\
+$line_break\
+$character"""
+
+[character]
+# Carbon Blue 60 for success, Red 60 for error
+success_symbol = "[❯](bold #0f62fe)"
+error_symbol = "[❯](bold #da1e28)"
+
+[directory]
+# Carbon Blue 60
+style = "bold #0f62fe"
+truncation_length = 3
+truncate_to_repo = false
+format = "[$path]($style) "
+
+[git_branch]
+symbol = " "
+# Light Gray for branch name (neutral)
+style = "#e0e0e0"
+format = "[$symbol$branch]($style) "
+
+[git_status]
+# Carbon Re 60
+style = "#da1e28"
+format = '([$all_status$ahead_behind]($style) )'
+conflicted = "×"
+ahead = "↑"
+behind = "↓"
+diverged = "↕"
+untracked = "?"
+stashed = "$"
+modified = "!"
+staged = "+"
+renamed = "»"
+deleted = "×"
+
+# Disable extra modules for minimalism
+[package]
+disabled = true
+
+[time]
+disabled = true
+
+[cmd_duration]
+disabled = true
+
+[rust]
+disabled = true
+
+[nodejs]
+disabled = true
+
+[docker_context]
+disabled = true

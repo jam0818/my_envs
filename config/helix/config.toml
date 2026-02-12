@@ -1,0 +1,105 @@
+# Helix Editor Configuration
+# IBM Carbon Design Style - Information Rich
+
+theme = "carbon-dark"
+
+[editor]
+line-number = "relative"
+mouse = true
+cursorline = true
+auto-save = true
+bufferline = "always"
+color-modes = true
+gutters = ["diagnostics", "spacer", "line-numbers", "spacer", "diff"]
+auto-info = true
+completion-trigger-len = 1
+true-color = true
+rulers = [80, 120]
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[editor.file-picker]
+hidden = false
+git-ignore = true
+git-global = true
+git-exclude = true
+max-depth = 6
+
+[editor.statusline]
+left = [
+    "mode",
+    "spinner",
+    "file-name",
+    "file-modification-indicator",
+    "read-only-indicator",
+    "file-encoding",
+]
+center = ["version-control"]
+right = [
+    "diagnostics",
+    "selections",
+    "register",
+    "position",
+    "position-percentage",
+    "total-line-numbers",
+    "file-type",
+]
+mode.normal = "NORMAL"
+mode.insert = "INSERT"
+mode.select = "SELECT"
+
+[editor.lsp]
+display-messages = true
+display-inlay-hints = true
+display-signature-help-docs = true
+auto-signature-help = true
+snippets = true
+goto-reference-include-declaration = true
+
+[editor.soft-wrap]
+enable = true
+max-wrap = 25
+max-indent-retain = 40
+
+[editor.smart-tab]
+enable = true
+supersede-menu = false
+
+[editor.whitespace.render]
+space = "none"
+tab = "all"
+newline = "none"
+
+[editor.whitespace.characters]
+space = "·"
+nbsp = "⍽"
+tab = "→"
+newline = "⏎"
+tabpad = "·"
+
+[editor.indent-guides]
+render = true
+character = "│"
+skip-levels = 0
+
+[keys.normal]
+C-s = ":w"
+C-q = ":q"
+C-e = [
+    ":new",
+    ":insert-output yazi-pick",
+    "select_all",
+    "split_selection_on_newline",
+    "goto_file",
+    ":buffer-close!",
+] # Yaziファイルツリー
+space.f = "file_picker_in_current_directory" # カレントディレクトリ内のファイル
+space.F = "file_picker" # 再帰的ファイル検索（プロジェクト全体）
+space.b = "buffer_picker" # 開いているバッファ一覧
+C-g = ":toggle-option lsp.display-inlay-hints"
+
+[keys.insert]
+C-s = ":w"

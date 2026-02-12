@@ -1,0 +1,84 @@
+# IBM Carbon Dark Theme for Helix
+# Based on Carbon Design System
+
+"ui.background" = { bg = "gray-100" }
+"ui.text" = "white"
+"ui.text.focus" = "white"
+"ui.selection" = { bg = "gray-80" }
+"ui.linenr" = "gray-60"
+"ui.linenr.selected" = "blue-60"
+"ui.statusline" = { fg = "white", bg = "gray-90" }
+"ui.statusline.inactive" = { fg = "gray-60", bg = "gray-100" }
+"ui.cursor" = { fg = "gray-100", bg = "blue-60" }
+"ui.cursor.match" = { bg = "gray-80" }
+"ui.menu" = { fg = "white", bg = "gray-90" }
+"ui.menu.selected" = { fg = "white", bg = "blue-60" }
+"ui.popup" = { fg = "white", bg = "gray-90" }
+"ui.window" = { fg = "gray-60" }
+
+"comment" = "gray-60"
+"constant" = "cyan-40"
+"constant.numeric" = "cyan-40"
+"constant.character.escape" = "magenta-40"
+"string" = "green-40"
+"type" = "blue-40"
+"keyword" = "magenta-50"
+"function" = "blue-50"
+"variable" = "white"
+"variable.parameter" = "orange-40"
+"operator" = "white"
+"special" = "magenta-40"
+
+"diagnostic.error" = { underline = { color = "red-50", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "yellow-30", style = "curl" } }
+"diagnostic.info" = { underline = { color = "blue-50", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "gray-60", style = "curl" } }
+
+"diff.plus" = "green-50"
+"diff.delta" = "yellow-30"
+"diff.minus" = "red-50"
+
+"markup.heading" = "blue-50"
+"markup.list" = "white"
+"markup.bold" = { fg = "white", modifiers = ["bold"] }
+"markup.italic" = { fg = "white", modifiers = ["italic"] }
+"markup.link.url" = { fg = "blue-40", underline = { style = "line" } }
+"markup.link.text" = "white"
+"markup.quote" = "gray-50"
+"markup.raw" = "green-40"
+
+[palette]
+# IBM Carbon Color Palette
+gray-100 = "#161616"
+gray-90 = "#262626"
+gray-80 = "#393939"
+gray-70 = "#525252"
+gray-60 = "#6f6f6f"
+gray-50 = "#8d8d8d"
+gray-40 = "#a8a8a8"
+gray-30 = "#c6c6c6"
+gray-20 = "#e0e0e0"
+gray-10 = "#f4f4f4"
+
+white = "#ffffff"
+black = "#000000"
+
+blue-60 = "#0f62fe"
+blue-50 = "#4589ff"
+blue-40 = "#78a9ff"
+blue-30 = "#a6c8ff"
+
+red-50 = "#da1e28"
+red-40 = "#fa4d56"
+
+green-50 = "#42be65"
+green-40 = "#6fdc8c"
+
+yellow-30 = "#f1c21b"
+
+cyan-40 = "#33b1ff"
+
+magenta-50 = "#8a3ffc"
+magenta-40 = "#a56eff"
+
+orange-40 = "#ff832b"

@@ -1,0 +1,7 @@
+# source|destination
+config/zsh/.zshrc|$HOME/.zshrc
+config/starship.toml|$XDG_CONFIG_HOME/starship.toml
+config/zellij/config.kdl|$XDG_CONFIG_HOME/zellij/config.kdl
+config/yazi/yazi.toml|$XDG_CONFIG_HOME/yazi/yazi.toml
+config/helix/config.toml|$XDG_CONFIG_HOME/helix/config.toml
+config/helix/themes/carbon-dark.toml|$XDG_CONFIG_HOME/helix/themes/carbon-dark.toml
